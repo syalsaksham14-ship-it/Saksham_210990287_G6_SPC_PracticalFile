@@ -1,33 +1,26 @@
 #include <stdio.h>
 
-int main()
-{
-    int row, column;
-    int rows = 6;
+int main() {
+    int i, j, space, rows = 6;
 
-    printf("Pattern (a):\n");
-    for (row = 1; row <= rows; row++) {
-        for (column = 1; column <= row; column++) {
-            printf("*");
-            if (column < row) {
-                printf(" ");
-            }
+    printf("Pattern a):\n");
+    for (i = 1; i <= rows; i++) {
+        for (j = 1; j <= i; j++) {
+            printf("* ");
         }
         printf("\n");
     }
 
-    printf("Pattern (b):\n");
-    for (row = 1; row <= rows; row++) {
-        for (column = 1; column <= rows - row; column++) {
-            printf(" ");
+    printf("\nPattern b):\n");
+    for (i = 1; i <= rows; i++) {
+        for (space = 1; space <= rows - i; space++) {
+            printf("  ");
         }
-        for (column = 1; column <= row; column++) {
-            printf("*");
-            if (column < row) {
-                printf(" ");
-            }
+        for (j = 1; j <= i; j++) {
+            printf("* ");
         }
         printf("\n");
     }
+
     return 0;
 }
